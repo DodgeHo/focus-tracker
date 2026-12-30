@@ -73,6 +73,10 @@ Elements may be unregistered to return to using default focus.
 
 If an element is removed from the DOM, it should be unregistered to clean up the event handlers and memory usage.
 
+### Reduced motion
+
+When a user's device is set to [reduce motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion), the focus tracker appears on each element straight away instead of using transitions. No configuration is needed.
+
 ## Advanced Use Cases
 
 The registration method allows for more advanced use cases to support sparse registrations and nested registrations. Below are some common examples.
